@@ -1,13 +1,13 @@
 {
  "start": "2026-10-02",
- "kas": -366.54257876313477,
+ "kas": -381.4857382078676,
  "posities": {
   "IUES.L": 210.49709014325748,
   "IUHC.L": 208.30277411802703,
   "IUCS.L": 259.093882723365,
-  "IUMS.L": 238.10673220802204
+  "IUFS.L": 164.30764221291344
  },
- "maand": "2026-11",
+ "maand": "2026-12",
  "historie": [
   {
    "datum": "2026-10-02",
@@ -203,6 +203,11 @@
    "datum": "2026-11-27",
    "waarde": 10156.5,
    "wereld": 9877.34
+  },
+  {
+   "datum": "2026-12-02",
+   "waarde": 10283.95,
+   "wereld": 10115.67
   }
  ],
  "transacties": [
@@ -304,35 +309,53 @@
    "bedrag": 2546.24,
    "koers": 10.6937,
    "kosten": 3.0
+  },
+  {
+   "datum": "2026-12-02",
+   "ticker": "IUMS.L",
+   "naam": "VS Grondstoffen",
+   "actie": "verkoop",
+   "bedrag": 2550.68,
+   "koers": 10.7123,
+   "kosten": 3.0
+  },
+  {
+   "datum": "2026-12-02",
+   "ticker": "IUFS.L",
+   "naam": "VS Financi\u00ebel",
+   "actie": "koop",
+   "bedrag": 2559.62,
+   "koers": 15.5782,
+   "kosten": 3.0
   }
  ],
  "bench_eenheden": 77.63372556117896,
- "kosten_totaal": 33.95,
+ "kosten_totaal": 39.95,
  "laatste_signaal": {
-  "datum": "2026-11-02",
+  "datum": "2026-12-02",
   "scores": {
-   "IUES.L": 32.53,
-   "IUHC.L": 24.66,
-   "IUCS.L": 15.04,
-   "IUMS.L": 12.1,
-   "IUFS.L": 9.54,
-   "IUIT.L": 9.41,
-   "IJPA.AS": 7.83,
-   "EXSA.DE": 6.22,
-   "IUUS.L": 3.73,
-   "IUCD.L": 3.49,
-   "IUIS.L": 3.46,
-   "EUNM.DE": 2.55,
-   "EUNH.DE": -1.36,
-   "4GLD.DE": -3.81,
-   "IUCM.L": -8.21
+   "IUHC.L": 17.33,
+   "IUES.L": 17.23,
+   "IUCS.L": 16.99,
+   "IUFS.L": 9.82,
+   "IUMS.L": 9.34,
+   "IUCD.L": 7.78,
+   "IJPA.AS": 6.49,
+   "IUUS.L": 4.85,
+   "IUIS.L": 4.85,
+   "EXSA.DE": 4.47,
+   "EUNM.DE": 2.47,
+   "IUCM.L": 1.05,
+   "EUNH.DE": -0.45,
+   "IUIT.L": -1.87,
+   "4GLD.DE": -9.89
   },
-  "geldmarkt": 1.0,
+  "geldmarkt": 1.01,
   "gekozen": {
-   "IUES.L": 0.25,
    "IUHC.L": 0.25,
+   "IUES.L": 0.25,
    "IUCS.L": 0.25,
-   "IUMS.L": 0.25
+   "IUFS.L": 0.25
   }
  }
 }
