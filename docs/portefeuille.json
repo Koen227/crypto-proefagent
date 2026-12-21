@@ -1,13 +1,13 @@
 {
- "bijgewerkt": "2026-12-19T00:51+00:00",
- "eurusd": 1.07307,
- "eurusd_datum": "2026-12-18",
+ "bijgewerkt": "2026-12-21T23:13+00:00",
+ "eurusd": 1.07043,
+ "eurusd_datum": "2026-12-21",
  "vrij_saldo": 7.63,
  "gerealiseerd": 5102.47,
- "waarde": 30573.95,
+ "waarde": 30597.33,
  "aankoopwaarde": 32771.45,
- "ongerealiseerd": -2197.5,
- "vandaag": 1366.81,
+ "ongerealiseerd": -2174.12,
+ "vandaag": 1356.88,
  "niet_bijgewerkt": [],
  "posities": [
   {
@@ -55,10 +55,10 @@
    "koers": 16.24,
    "koersdatum": "2026-12-17",
    "vorige_slot": 14.824,
-   "waarde": 5902.34,
+   "waarde": 5916.85,
    "aankoopwaarde": 3496.17,
-   "resultaat": 2406.17,
-   "vandaag": 484.86,
+   "resultaat": 2420.68,
+   "vandaag": 529.14,
    "verouderd": false
   },
   {
@@ -86,13 +86,13 @@
    "ticker": "TTWO",
    "aantal": 20,
    "gak": 232.0,
-   "koers": 210.01,
-   "koersdatum": "2026-12-18",
-   "vorige_slot": 205.49,
-   "waarde": 3914.21,
+   "koers": 209.97,
+   "koersdatum": "2026-12-21",
+   "vorige_slot": 210.01,
+   "waarde": 3923.08,
    "aankoopwaarde": 4092.58,
-   "resultaat": -178.37,
-   "vandaag": 63.08,
+   "resultaat": -169.5,
+   "vandaag": 8.87,
    "verouderd": false
   }
  ]
