@@ -1,13 +1,13 @@
 {
- "bijgewerkt": "2026-12-25T01:39+00:00",
- "eurusd": 1.07043,
+ "bijgewerkt": "2026-12-25T21:29+00:00",
+ "eurusd": 1.07158,
  "eurusd_datum": "2026-12-25",
  "vrij_saldo": 7.63,
  "gerealiseerd": 5102.47,
- "waarde": 30599.03,
+ "waarde": 30675.17,
  "aankoopwaarde": 32771.45,
- "ongerealiseerd": -2172.42,
- "vandaag": -58.75,
+ "ongerealiseerd": -2096.28,
+ "vandaag": 12.87,
  "niet_bijgewerkt": [],
  "posities": [
   {
@@ -52,13 +52,13 @@
    "ticker": "SEMI.AS",
    "aantal": 390,
    "gak": 10.472,
-   "koers": 15.498,
-   "koersdatum": "2026-12-23",
-   "vorige_slot": 15.44,
-   "waarde": 5646.51,
+   "koers": 15.738,
+   "koersdatum": "2026-12-24",
+   "vorige_slot": 15.498,
+   "waarde": 5727.81,
    "aankoopwaarde": 3496.17,
-   "resultaat": 2150.34,
-   "vandaag": 5.48,
+   "resultaat": 2231.64,
+   "vandaag": 65.59,
    "verouderd": false
   },
   {
@@ -86,13 +86,13 @@
    "ticker": "TTWO",
    "aantal": 20,
    "gak": 232.0,
-   "koers": 211.3,
-   "koersdatum": "2026-12-23",
-   "vorige_slot": 212.19,
-   "waarde": 3947.93,
+   "koers": 211.25,
+   "koersdatum": "2026-12-24",
+   "vorige_slot": 211.3,
+   "waarde": 3942.77,
    "aankoopwaarde": 4092.58,
-   "resultaat": -144.65,
-   "vandaag": -27.66,
+   "resultaat": -149.81,
+   "vandaag": -16.15,
    "verouderd": false
   }
  ]
