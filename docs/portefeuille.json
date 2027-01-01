@@ -1,13 +1,13 @@
 {
- "bijgewerkt": "2026-12-31T22:05+00:00",
- "eurusd": 1.05419,
- "eurusd_datum": "2026-12-31",
+ "bijgewerkt": "2027-01-01T22:24+00:00",
+ "eurusd": 1.05441,
+ "eurusd_datum": "2027-01-01",
  "vrij_saldo": 7.63,
  "gerealiseerd": 5102.47,
- "waarde": 30788.64,
+ "waarde": 30786.65,
  "aankoopwaarde": 32771.45,
- "ongerealiseerd": -1982.81,
- "vandaag": 189.09,
+ "ongerealiseerd": -1984.8,
+ "vandaag": 158.27,
  "niet_bijgewerkt": [],
  "posities": [
   {
@@ -55,10 +55,10 @@
    "koers": 15.168,
    "koersdatum": "2026-12-31",
    "vorige_slot": 15.374,
-   "waarde": 5611.46,
+   "waarde": 5610.28,
    "aankoopwaarde": 3496.17,
-   "resultaat": 2115.29,
-   "vandaag": -29.44,
+   "resultaat": 2114.11,
+   "vandaag": -47.71,
    "verouderd": false
   },
   {
@@ -89,10 +89,10 @@
    "koers": 204.85,
    "koersdatum": "2026-12-31",
    "vorige_slot": 205.78,
-   "waarde": 3886.41,
+   "waarde": 3885.6,
    "aankoopwaarde": 4092.58,
-   "resultaat": -206.17,
-   "vandaag": 14.46,
+   "resultaat": -206.98,
+   "vandaag": 1.91,
    "verouderd": false
   }
  ]
